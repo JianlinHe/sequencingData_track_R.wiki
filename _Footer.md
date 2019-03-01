@@ -1,0 +1,2 @@
+Fig. 4
+GO enrichment (a) of genes associated with dLGN epigenetic changes and gene expression and DNA methylation profiles for Sox5 (b–d) and CACNA1A (e–g). The genes associated with dLGN methylation changes are with DMRs in gene body or within 10 kb upstream from their transcriptional starting sites. a The color bar from white to dark blue denotes the significance of GO term from low to high. The genomic loci for b and e are chr6:143,828,425-144,219,297 and chr8:84,415,364-84,640,249, respectively
